@@ -15,10 +15,102 @@
 - 주말은 스페어처럼 사용 → 추가적으로 시간을 더 쓰고 싶다면 주말을 이용합니다.
 - 의견은 자유롭게 제시하며, 제시한 사람의 의견을 주의 깊게 경청합니다.
 
-# [Github] PR 및 ISSUE Rule, Commit message
+## [Github] PR 및 ISSUE Rule, Commit message
 
 - 코드 수정 및 PR 시
     - 프론트엔드 최소 1명 approve (백엔드 팀원은 1명이 지정되어 approve 합니다.)
     - 백엔드 최소 1명 approve (프론트엔드 팀원은 1명이 지정되어 approve 합니다.)
 - PR은 최대한 양식에 맞춰서 작성합니다.
 - Commit message 는 commit message 룰에 맞춰 작성합니다.
+
+# 💌 Commit Message
+1. 적절한 커밋 접두사 작성
+1. 커밋 메시지 내용 작성
+1. 내용 뒤에 이슈 (#이슈 번호)와 같이 작성하여 이슈 연결
+
+[FE/BE] 🔧 Conf: 초기 환경 설정 (#1)
+
+|접두사|설명|
+|:--|:--|
+|Feat:|새로운 기능 구현|
+|Add:|에셋 파일 추가|
+|Fix:|버그 수정|
+|Docs:|문서 추가 및 수정|
+|Style:|스타일링 작업|
+|Refactor:|코드 리팩토링 (동작 변경 없음)|
+|Test:|테스트|
+|Deploy:|배포|
+|Conf:|빌드, 환경 설정|
+|Chore:|기타 작업|
+
+# 🔮 Naming 규칙
+* 상수 : CAPITAL_SNAKE_CASE
+
+* 변수/함수 : camelCase
+
+* 클래스/컴포넌트/인터페이스 : PascalCase
+
+* [Front, Server] 상위 디렉토리명 : camelCase
+
+* [Front] 하위 컴포넌트 디렉토리명 : PascalCase
+
+* [Server] 디렉토리 구조 : 도메인 - 레이어 구조
+
+## 적용 예시
+```javascript
+복사
+
+`상수`
+
+const MY_NAME = 'thomas';
+
+`변수, 함수`
+
+const roomNumber = 3;
+const getYourData = ()=> console.log("hello world");
+
+`클래스, 컴포넌트, 인터페이스 예시`
+
+class Person{}
+
+const Person = () => {}
+
+interface Person{}
+```
+
+## Front-End 디렉토리 구조
+```javascript
+├── assets
+│   └── button-icon.png
+├── components
+│   └── Chat
+│       ├── Chat.tsx
+│       ├── index.ts
+│       └── style.ts
+├── contexts
+│   └── userContext.tsx
+├── pages
+│   └── Main
+│       ├── Main.tsx
+│       ├── index.ts
+│       └── style.ts
+├── styles
+│   ├── GlobalStyle.tsx
+│   └── Theme.tsx
+├── utils
+│   └── utils.ts
+├── App.tsx
+└── index.tsx
+```
+
+## Back-End 디렉토리 구조
+```javascript
+├── auth
+│   ├── auth.controller.ts
+│   ├── auth.model.ts
+│   ├── auth.service.ts
+│   ├── auth.repository.ts
+│   └── auth.dto.ts
+│       
+
+```
