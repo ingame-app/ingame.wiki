@@ -1,16 +1,11 @@
 # 👋 소개말
+
+![inGame](https://github.com/ingame-app/ingame/assets/85404190/46ed612d-73db-4297-86fa-a9ad9e0fd8ad)
+
 <div align=center>
-하루하루 성장하는 경험을 하고 싶으신가요?<br>
-Ingame을 통해 나만의 성장스토리를 만들어보세요!
+<h3>하루하루 성장하는 경험을 하고 싶으신가요?</h3>
+<h3>Ingame을 통해 나만의 성장스토리를 만들어보세요!</h3>
 </div>
-<br>
-<p align="center">
-<a href="https://ingame.prgms-fullcycle.com/">
-  <img src="https://github.com/ingame-app/ingame/assets/85404190/d6dfb6d0-35f9-493b-9c31-7a5bdc0f501b" />
-</a>
-</p>
-
-
 
 
 # 👉 팀원소개
