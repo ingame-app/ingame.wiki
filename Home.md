@@ -3,12 +3,15 @@
 ![inGame](https://github.com/ingame-app/ingame/assets/85404190/46ed612d-73db-4297-86fa-a9ad9e0fd8ad)
 
 <div align=center>
-<h3>하루하루 성장하는 경험을 하고 싶으신가요?</h3>
-<h3>Ingame을 통해 나만의 성장스토리를 만들어보세요!</h3>
+  하루하루 성장하는 경험을 하고 싶으신가요?
+  <br/>
+  Ingame을 통해 나만의 성장스토리를 만들어보세요
+  <br/><br/>
+  <a href="https://ingame.prgms-fullcycle.com/">👉 InGame</a>
 </div>
 
 
-# 👉 팀원소개
+# 👀 팀원소개
 |<img src="https://ca.slack-edge.com/T061BFHLJJ1-U065H328KRA-6f7cd4988704-512" width="200" height="200"/>|<img src="https://ca.slack-edge.com/T061BFHLJJ1-U065FKP8N2X-cac1fb5fe0df-512" width="200" height="200"/> |<img src="https://ca.slack-edge.com/T061BFHLJJ1-U065SGBC3GR-4e01ddf5130e-512" width="200" height="200"/>|<img src="https://ca.slack-edge.com/T061BFHLJJ1-U065DTXNWJX-a831a8c0840b-512" width="200" height="200"/>|<img src="https://ca.slack-edge.com/T061BFHLJJ1-U065B0SP7PX-c8132116aefa-512" width="200" height="200"/>|
 |:--:|:--:|:--:|:--:|:--:|
 |신원익|김승균|김성현|윤정현|장석원|
