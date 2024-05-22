@@ -23,6 +23,12 @@
 - PR은 최대한 양식에 맞춰서 작성합니다.
 - Commit message 는 commit message 룰에 맞춰 작성합니다.
 
+# 〽️ Git Branch 전략
+- `type/브랜치 목적` 형식으로 브랜치 이름을 작성합니다.
+    - 예시) fix/quests-api, feat/userProfile …
+- `git-flow`를 사용한다.
+![image](https://github.com/ingame-app/ingame/assets/85404190/2dc85610-e41a-4a07-8b37-66a8022fc17e)
+
 # 💌 Commit Message
 1. 적절한 커밋 접두사 작성
 1. 커밋 메시지 내용 작성
