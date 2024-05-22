@@ -21,5 +21,8 @@
 * [17차 회의](https://prgrms.notion.site/17-e5b8470bef1348afa8d78d6d9a7c858b)
 * [18차 회의](https://prgrms.notion.site/18-ceb4e7da55d54361a55ff2298e55738e)
 
+# 참고자료(Reference)
+[👉참고자료 바로가기](https://prgrms.notion.site/Reference-c13a55b4deea428b817421c784807878)
+
 
 
