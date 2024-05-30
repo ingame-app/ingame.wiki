@@ -41,8 +41,10 @@
 ![Kapture 2024-05-30 at 23 01 40](https://github.com/ingame-app/ingame/assets/85404190/c1adda09-037a-46e1-947e-6c766cbb3ec7)
 
 ### ⭐️랭킹 페이지
-퀘스트를 성공하면 퀘스트 창이 초록색으로 변경됩니다.
-또한 성공 시 일정한 경험치를 지급 받는데 랭킹 페이지에서 다른 유저들과 비교하여 순위를 알 수 있습니다.
+<div>
+퀘스트를 성공하면 퀘스트 창이 초록색으로 변경됩니다.</br>
+또한 성공 시 일정한 경험치를 지급 받는데 랭킹 페이지에서 다른 유저들과 비교하여 순위를 알 수 있습니다.</br>
+</div>
 <img src="https://github.com/ingame-app/ingame/assets/85404190/8df15c73-ca3c-4ac0-a9f0-9badd6ef2184" width="430" height="751">
 <img src="https://github.com/ingame-app/ingame/assets/85404190/0282d9e3-43fa-4b6d-812d-4ace19642fd1" width="430" height="751">
 
